@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-22T23:28:01.762102+00:00",
+  "generated_at": "2026-12-05T00:47:37.055266+00:00",
   "season": 2026,
   "source": "ml_models_fastf1",
   "total_rounds": 24,
@@ -19,32 +19,32 @@
       "date": "2026-03-15",
       "sprint": false,
       "is_completed": true,
-      "predicted_winner": "Williams",
+      "predicted_winner": "Red Bull Racing",
       "win_probabilities": [
         {
-          "constructor": "Williams",
-          "win_probability": 0.1025
+          "constructor": "Red Bull Racing",
+          "win_probability": 0.1072
         },
         {
           "constructor": "McLaren",
-          "win_probability": 0.1023
-        },
-        {
-          "constructor": "Red Bull Racing",
-          "win_probability": 0.1018
-        },
-        {
-          "constructor": "Haas",
-          "win_probability": 0.101
+          "win_probability": 0.106
         },
         {
           "constructor": "Cadillac",
-          "win_probability": 0.101
+          "win_probability": 0.1058
+        },
+        {
+          "constructor": "Williams",
+          "win_probability": 0.1057
+        },
+        {
+          "constructor": "Mercedes",
+          "win_probability": 0.1043
         }
       ],
       "predicted_podium": {
-        "P1": "Ferrari",
-        "P2": "Williams",
+        "P1": "Williams",
+        "P2": "Ferrari",
         "P3": "Aston Martin"
       }
     },
@@ -55,32 +55,32 @@
       "date": "2026-03-22",
       "sprint": true,
       "is_completed": true,
-      "predicted_winner": "Williams",
+      "predicted_winner": "Red Bull Racing",
       "win_probabilities": [
         {
-          "constructor": "Williams",
-          "win_probability": 0.1666
-        },
-        {
           "constructor": "Red Bull Racing",
-          "win_probability": 0.1623
+          "win_probability": 0.1862
         },
         {
           "constructor": "McLaren",
-          "win_probability": 0.1617
+          "win_probability": 0.1781
+        },
+        {
+          "constructor": "Williams",
+          "win_probability": 0.1759
+        },
+        {
+          "constructor": "Cadillac",
+          "win_probability": 0.143
         },
         {
           "constructor": "Mercedes",
-          "win_probability": 0.1365
-        },
-        {
-          "constructor": "Haas",
-          "win_probability": 0.1256
+          "win_probability": 0.1411
         }
       ],
       "predicted_podium": {
-        "P1": "Red Bull Racing",
-        "P2": "Williams",
+        "P1": "Williams",
+        "P2": "Ferrari",
         "P3": "Aston Martin"
       }
     },
@@ -91,32 +91,32 @@
       "date": "2026-04-05",
       "sprint": false,
       "is_completed": true,
-      "predicted_winner": "Williams",
+      "predicted_winner": "Red Bull Racing",
       "win_probabilities": [
         {
-          "constructor": "Williams",
-          "win_probability": 0.1471
+          "constructor": "Red Bull Racing",
+          "win_probability": 0.162
         },
         {
           "constructor": "McLaren",
-          "win_probability": 0.1454
+          "win_probability": 0.1594
         },
         {
-          "constructor": "Red Bull Racing",
-          "win_probability": 0.1447
+          "constructor": "Williams",
+          "win_probability": 0.1581
         },
         {
           "constructor": "Mercedes",
-          "win_probability": 0.1361
+          "win_probability": 0.1452
         },
         {
-          "constructor": "Haas",
-          "win_probability": 0.1251
+          "constructor": "Cadillac",
+          "win_probability": 0.1393
         }
       ],
       "predicted_podium": {
         "P1": "Red Bull Racing",
-        "P2": "Williams",
+        "P2": "Ferrari",
         "P3": "Aston Martin"
       }
     },
@@ -127,32 +127,32 @@
       "date": "2026-04-19",
       "sprint": false,
       "is_completed": true,
-      "predicted_winner": "Williams",
+      "predicted_winner": "Red Bull Racing",
       "win_probabilities": [
         {
-          "constructor": "Williams",
-          "win_probability": 0.1572
-        },
-        {
           "constructor": "Red Bull Racing",
-          "win_probability": 0.1547
+          "win_probability": 0.1736
         },
         {
           "constructor": "McLaren",
-          "win_probability": 0.1543
+          "win_probability": 0.1688
+        },
+        {
+          "constructor": "Williams",
+          "win_probability": 0.1675
         },
         {
           "constructor": "Mercedes",
-          "win_probability": 0.1386
+          "win_probability": 0.1547
         },
         {
-          "constructor": "Haas",
-          "win_probability": 0.122
+          "constructor": "Cadillac",
+          "win_probability": 0.1363
         }
       ],
       "predicted_podium": {
         "P1": "Red Bull Racing",
-        "P2": "Williams",
+        "P2": "Ferrari",
         "P3": "Aston Martin"
       }
     },
@@ -163,27 +163,27 @@
       "date": "2026-04-26",
       "sprint": false,
       "is_completed": true,
-      "predicted_winner": "Williams",
+      "predicted_winner": "Red Bull Racing",
       "win_probabilities": [
         {
-          "constructor": "Williams",
-          "win_probability": 0.1391
+          "constructor": "Red Bull Racing",
+          "win_probability": 0.1409
         },
         {
           "constructor": "McLaren",
-          "win_probability": 0.1381
+          "win_probability": 0.1388
         },
         {
-          "constructor": "Red Bull Racing",
-          "win_probability": 0.1372
-        },
-        {
-          "constructor": "Haas",
-          "win_probability": 0.1046
+          "constructor": "Williams",
+          "win_probability": 0.1384
         },
         {
           "constructor": "Cadillac",
-          "win_probability": 0.1046
+          "win_probability": 0.1067
+        },
+        {
+          "constructor": "Audi",
+          "win_probability": 0.0972
         }
       ],
       "predicted_podium": {
@@ -199,32 +199,32 @@
       "date": "2026-05-03",
       "sprint": true,
       "is_completed": true,
-      "predicted_winner": "Williams",
+      "predicted_winner": "Red Bull Racing",
       "win_probabilities": [
         {
-          "constructor": "Williams",
-          "win_probability": 0.1947
+          "constructor": "Red Bull Racing",
+          "win_probability": 0.1993
         },
         {
           "constructor": "McLaren",
-          "win_probability": 0.187
+          "win_probability": 0.19
         },
         {
-          "constructor": "Red Bull Racing",
-          "win_probability": 0.1841
+          "constructor": "Williams",
+          "win_probability": 0.1828
         },
         {
           "constructor": "Mercedes",
-          "win_probability": 0.1521
+          "win_probability": 0.1443
         },
         {
-          "constructor": "Haas",
-          "win_probability": 0.0703
+          "constructor": "Cadillac",
+          "win_probability": 0.0753
         }
       ],
       "predicted_podium": {
         "P1": "Red Bull Racing",
-        "P2": "Williams",
+        "P2": "Ferrari",
         "P3": "Aston Martin"
       }
     },
@@ -235,32 +235,32 @@
       "date": "2026-05-17",
       "sprint": false,
       "is_completed": true,
-      "predicted_winner": "Williams",
+      "predicted_winner": "Red Bull Racing",
       "win_probabilities": [
         {
-          "constructor": "Williams",
-          "win_probability": 0.1671
-        },
-        {
           "constructor": "Red Bull Racing",
-          "win_probability": 0.1635
+          "win_probability": 0.1706
         },
         {
           "constructor": "McLaren",
-          "win_probability": 0.163
+          "win_probability": 0.1647
+        },
+        {
+          "constructor": "Williams",
+          "win_probability": 0.1622
         },
         {
           "constructor": "Mercedes",
-          "win_probability": 0.1414
+          "win_probability": 0.1353
         },
         {
-          "constructor": "Haas",
-          "win_probability": 0.0844
+          "constructor": "Cadillac",
+          "win_probability": 0.0876
         }
       ],
       "predicted_podium": {
         "P1": "Red Bull Racing",
-        "P2": "Williams",
+        "P2": "Ferrari",
         "P3": "Aston Martin"
       }
     },
@@ -271,32 +271,32 @@
       "date": "2026-05-24",
       "sprint": false,
       "is_completed": true,
-      "predicted_winner": "Williams",
+      "predicted_winner": "Red Bull Racing",
       "win_probabilities": [
         {
-          "constructor": "Williams",
-          "win_probability": 0.1801
+          "constructor": "Red Bull Racing",
+          "win_probability": 0.1841
         },
         {
           "constructor": "McLaren",
-          "win_probability": 0.175
+          "win_probability": 0.1779
         },
         {
-          "constructor": "Red Bull Racing",
-          "win_probability": 0.1731
+          "constructor": "Williams",
+          "win_probability": 0.1733
         },
         {
           "constructor": "Mercedes",
-          "win_probability": 0.1406
+          "win_probability": 0.1321
         },
         {
-          "constructor": "Haas",
-          "win_probability": 0.0806
+          "constructor": "Cadillac",
+          "win_probability": 0.0852
         }
       ],
       "predicted_podium": {
         "P1": "Red Bull Racing",
-        "P2": "Williams",
+        "P2": "Ferrari",
         "P3": "Aston Martin"
       }
     },
@@ -307,27 +307,27 @@
       "date": "2026-06-07",
       "sprint": false,
       "is_completed": true,
-      "predicted_winner": "Williams",
+      "predicted_winner": "Red Bull Racing",
       "win_probabilities": [
         {
-          "constructor": "Williams",
-          "win_probability": 0.1484
+          "constructor": "Red Bull Racing",
+          "win_probability": 0.1508
         },
         {
           "constructor": "McLaren",
-          "win_probability": 0.1469
+          "win_probability": 0.1489
         },
         {
-          "constructor": "Red Bull Racing",
-          "win_probability": 0.1463
-        },
-        {
-          "constructor": "Haas",
-          "win_probability": 0.1034
+          "constructor": "Williams",
+          "win_probability": 0.1475
         },
         {
           "constructor": "Cadillac",
-          "win_probability": 0.1034
+          "win_probability": 0.1063
+        },
+        {
+          "constructor": "Audi",
+          "win_probability": 0.095
         }
       ],
       "predicted_podium": {
@@ -343,32 +343,32 @@
       "date": "2026-06-14",
       "sprint": true,
       "is_completed": true,
-      "predicted_winner": "Williams",
+      "predicted_winner": "Red Bull Racing",
       "win_probabilities": [
         {
-          "constructor": "Williams",
-          "win_probability": 0.1381
-        },
-        {
           "constructor": "Red Bull Racing",
-          "win_probability": 0.1351
+          "win_probability": 0.1375
         },
         {
           "constructor": "McLaren",
-          "win_probability": 0.1346
+          "win_probability": 0.1328
+        },
+        {
+          "constructor": "Williams",
+          "win_probability": 0.1308
         },
         {
           "constructor": "Mercedes",
-          "win_probability": 0.1218
+          "win_probability": 0.1156
         },
         {
-          "constructor": "Haas",
-          "win_probability": 0.1
+          "constructor": "Cadillac",
+          "win_probability": 0.1013
         }
       ],
       "predicted_podium": {
-        "P1": "Red Bull Racing",
-        "P2": "Williams",
+        "P1": "McLaren",
+        "P2": "Ferrari",
         "P3": "Aston Martin"
       }
     },
@@ -379,32 +379,32 @@
       "date": "2026-06-28",
       "sprint": false,
       "is_completed": true,
-      "predicted_winner": "Williams",
+      "predicted_winner": "Red Bull Racing",
       "win_probabilities": [
         {
-          "constructor": "Williams",
-          "win_probability": 0.2328
-        },
-        {
           "constructor": "Red Bull Racing",
-          "win_probability": 0.2137
-        },
-        {
-          "constructor": "Mercedes",
-          "win_probability": 0.1398
+          "win_probability": 0.1956
         },
         {
           "constructor": "McLaren",
-          "win_probability": 0.1319
+          "win_probability": 0.1889
         },
         {
-          "constructor": "Haas",
-          "win_probability": 0.0737
+          "constructor": "Mercedes",
+          "win_probability": 0.1797
+        },
+        {
+          "constructor": "Cadillac",
+          "win_probability": 0.0948
+        },
+        {
+          "constructor": "Williams",
+          "win_probability": 0.0905
         }
       ],
       "predicted_podium": {
-        "P1": "Red Bull Racing",
-        "P2": "Williams",
+        "P1": "McLaren",
+        "P2": "Ferrari",
         "P3": "Audi"
       }
     },
@@ -415,32 +415,32 @@
       "date": "2026-07-05",
       "sprint": false,
       "is_completed": true,
-      "predicted_winner": "Williams",
+      "predicted_winner": "Mercedes",
       "win_probabilities": [
         {
-          "constructor": "Williams",
-          "win_probability": 0.1733
+          "constructor": "Mercedes",
+          "win_probability": 0.1714
         },
         {
           "constructor": "Red Bull Racing",
-          "win_probability": 0.1696
-        },
-        {
-          "constructor": "Mercedes",
-          "win_probability": 0.161
+          "win_probability": 0.1687
         },
         {
           "constructor": "McLaren",
-          "win_probability": 0.1527
+          "win_probability": 0.1655
         },
         {
-          "constructor": "Haas",
-          "win_probability": 0.082
+          "constructor": "Williams",
+          "win_probability": 0.1311
+        },
+        {
+          "constructor": "Cadillac",
+          "win_probability": 0.0873
         }
       ],
       "predicted_podium": {
-        "P1": "Red Bull Racing",
-        "P2": "Williams",
+        "P1": "Mercedes",
+        "P2": "Red Bull Racing",
         "P3": "Aston Martin"
       }
     },
@@ -451,32 +451,32 @@
       "date": "2026-07-19",
       "sprint": true,
       "is_completed": true,
-      "predicted_winner": "Williams",
+      "predicted_winner": "Red Bull Racing",
       "win_probabilities": [
         {
-          "constructor": "Williams",
-          "win_probability": 0.1507
-        },
-        {
           "constructor": "Red Bull Racing",
-          "win_probability": 0.1477
+          "win_probability": 0.1508
         },
         {
           "constructor": "McLaren",
-          "win_probability": 0.1446
+          "win_probability": 0.1466
+        },
+        {
+          "constructor": "Williams",
+          "win_probability": 0.1378
         },
         {
           "constructor": "Mercedes",
-          "win_probability": 0.1353
+          "win_probability": 0.1309
         },
         {
-          "constructor": "Haas",
-          "win_probability": 0.0948
+          "constructor": "Cadillac",
+          "win_probability": 0.0977
         }
       ],
       "predicted_podium": {
-        "P1": "Red Bull Racing",
-        "P2": "Williams",
+        "P1": "Mercedes",
+        "P2": "Red Bull Racing",
         "P3": "Aston Martin"
       }
     },
@@ -487,32 +487,32 @@
       "date": "2026-08-02",
       "sprint": false,
       "is_completed": true,
-      "predicted_winner": "Williams",
+      "predicted_winner": "Red Bull Racing",
       "win_probabilities": [
         {
-          "constructor": "Williams",
-          "win_probability": 0.1784
-        },
-        {
           "constructor": "Red Bull Racing",
-          "win_probability": 0.1748
+          "win_probability": 0.1802
         },
         {
           "constructor": "McLaren",
-          "win_probability": 0.168
+          "win_probability": 0.1754
         },
         {
           "constructor": "Mercedes",
-          "win_probability": 0.1562
+          "win_probability": 0.1646
         },
         {
-          "constructor": "Haas",
-          "win_probability": 0.0766
+          "constructor": "Williams",
+          "win_probability": 0.1583
+        },
+        {
+          "constructor": "Cadillac",
+          "win_probability": 0.0807
         }
       ],
       "predicted_podium": {
-        "P1": "Red Bull Racing",
-        "P2": "Williams",
+        "P1": "Mercedes",
+        "P2": "Red Bull Racing",
         "P3": "Aston Martin"
       }
     },
@@ -523,32 +523,32 @@
       "date": "2026-08-09",
       "sprint": false,
       "is_completed": true,
-      "predicted_winner": "Williams",
+      "predicted_winner": "Red Bull Racing",
       "win_probabilities": [
         {
-          "constructor": "Williams",
-          "win_probability": 0.1635
-        },
-        {
           "constructor": "Red Bull Racing",
-          "win_probability": 0.1605
+          "win_probability": 0.1642
         },
         {
           "constructor": "McLaren",
-          "win_probability": 0.159
+          "win_probability": 0.1633
+        },
+        {
+          "constructor": "Williams",
+          "win_probability": 0.157
         },
         {
           "constructor": "Mercedes",
-          "win_probability": 0.1551
+          "win_probability": 0.1544
         },
         {
-          "constructor": "Haas",
-          "win_probability": 0.0872
+          "constructor": "Cadillac",
+          "win_probability": 0.0905
         }
       ],
       "predicted_podium": {
-        "P1": "Red Bull Racing",
-        "P2": "Williams",
+        "P1": "Mercedes",
+        "P2": "Red Bull Racing",
         "P3": "Aston Martin"
       }
     },
@@ -559,32 +559,32 @@
       "date": "2026-08-30",
       "sprint": true,
       "is_completed": true,
-      "predicted_winner": "Williams",
+      "predicted_winner": "Red Bull Racing",
       "win_probabilities": [
         {
-          "constructor": "Williams",
-          "win_probability": 0.1552
-        },
-        {
           "constructor": "Red Bull Racing",
-          "win_probability": 0.1536
+          "win_probability": 0.1563
         },
         {
           "constructor": "McLaren",
-          "win_probability": 0.1513
+          "win_probability": 0.154
+        },
+        {
+          "constructor": "Williams",
+          "win_probability": 0.15
         },
         {
           "constructor": "Mercedes",
-          "win_probability": 0.1465
+          "win_probability": 0.1448
         },
         {
-          "constructor": "Haas",
-          "win_probability": 0.0901
+          "constructor": "Cadillac",
+          "win_probability": 0.0923
         }
       ],
       "predicted_podium": {
-        "P1": "Red Bull Racing",
-        "P2": "Williams",
+        "P1": "Mercedes",
+        "P2": "Red Bull Racing",
         "P3": "Aston Martin"
       }
     },
@@ -595,32 +595,32 @@
       "date": "2026-09-06",
       "sprint": false,
       "is_completed": true,
-      "predicted_winner": "Williams",
+      "predicted_winner": "Red Bull Racing",
       "win_probabilities": [
         {
-          "constructor": "Williams",
-          "win_probability": 0.164
-        },
-        {
           "constructor": "Red Bull Racing",
-          "win_probability": 0.1604
+          "win_probability": 0.1644
         },
         {
           "constructor": "McLaren",
-          "win_probability": 0.1594
+          "win_probability": 0.1626
+        },
+        {
+          "constructor": "Williams",
+          "win_probability": 0.1571
         },
         {
           "constructor": "Mercedes",
-          "win_probability": 0.1555
+          "win_probability": 0.1546
         },
         {
-          "constructor": "Haas",
-          "win_probability": 0.0875
+          "constructor": "Cadillac",
+          "win_probability": 0.0906
         }
       ],
       "predicted_podium": {
-        "P1": "Red Bull Racing",
-        "P2": "Williams",
+        "P1": "Mercedes",
+        "P2": "Red Bull Racing",
         "P3": "Aston Martin"
       }
     },
@@ -631,32 +631,32 @@
       "date": "2026-09-20",
       "sprint": false,
       "is_completed": true,
-      "predicted_winner": "Williams",
+      "predicted_winner": "Red Bull Racing",
       "win_probabilities": [
         {
-          "constructor": "Williams",
-          "win_probability": 0.1576
-        },
-        {
           "constructor": "Red Bull Racing",
-          "win_probability": 0.1565
+          "win_probability": 0.156
         },
         {
           "constructor": "Mercedes",
-          "win_probability": 0.1532
+          "win_probability": 0.1559
         },
         {
           "constructor": "McLaren",
-          "win_probability": 0.1513
+          "win_probability": 0.1549
         },
         {
-          "constructor": "Haas",
-          "win_probability": 0.0885
+          "constructor": "Williams",
+          "win_probability": 0.145
+        },
+        {
+          "constructor": "Cadillac",
+          "win_probability": 0.0901
         }
       ],
       "predicted_podium": {
-        "P1": "Red Bull Racing",
-        "P2": "Williams",
+        "P1": "Mercedes",
+        "P2": "Red Bull Racing",
         "P3": "Aston Martin"
       }
     },
@@ -667,32 +667,32 @@
       "date": "2026-10-04",
       "sprint": true,
       "is_completed": true,
-      "predicted_winner": "Williams",
+      "predicted_winner": "Red Bull Racing",
       "win_probabilities": [
-        {
-          "constructor": "Williams",
-          "win_probability": 0.1325
-        },
         {
           "constructor": "Red Bull Racing",
           "win_probability": 0.1316
         },
         {
           "constructor": "McLaren",
-          "win_probability": 0.1313
+          "win_probability": 0.1311
+        },
+        {
+          "constructor": "Williams",
+          "win_probability": 0.1297
+        },
+        {
+          "constructor": "Cadillac",
+          "win_probability": 0.1045
         },
         {
           "constructor": "Mercedes",
-          "win_probability": 0.109
-        },
-        {
-          "constructor": "Haas",
-          "win_probability": 0.1042
+          "win_probability": 0.1
         }
       ],
       "predicted_podium": {
-        "P1": "Red Bull Racing",
-        "P2": "Williams",
+        "P1": "McLaren",
+        "P2": "Red Bull Racing",
         "P3": "Aston Martin"
       }
     },
@@ -703,27 +703,27 @@
       "date": "2026-10-18",
       "sprint": false,
       "is_completed": true,
-      "predicted_winner": "Williams",
+      "predicted_winner": "Red Bull Racing",
       "win_probabilities": [
         {
-          "constructor": "Williams",
-          "win_probability": 0.1226
-        },
-        {
           "constructor": "Red Bull Racing",
-          "win_probability": 0.1221
+          "win_probability": 0.1231
         },
         {
           "constructor": "McLaren",
+          "win_probability": 0.123
+        },
+        {
+          "constructor": "Williams",
           "win_probability": 0.1218
         },
         {
-          "constructor": "Haas",
-          "win_probability": 0.105
+          "constructor": "Cadillac",
+          "win_probability": 0.1062
         },
         {
-          "constructor": "Cadillac",
-          "win_probability": 0.105
+          "constructor": "Audi",
+          "win_probability": 0.1004
         }
       ],
       "predicted_podium": {
@@ -739,32 +739,32 @@
       "date": "2026-10-25",
       "sprint": false,
       "is_completed": true,
-      "predicted_winner": "Williams",
+      "predicted_winner": "Red Bull Racing",
       "win_probabilities": [
         {
-          "constructor": "Williams",
-          "win_probability": 0.1602
-        },
-        {
           "constructor": "Red Bull Racing",
-          "win_probability": 0.157
+          "win_probability": 0.1598
         },
         {
           "constructor": "McLaren",
-          "win_probability": 0.1562
+          "win_probability": 0.1582
         },
         {
           "constructor": "Mercedes",
-          "win_probability": 0.1557
+          "win_probability": 0.1554
         },
         {
-          "constructor": "Haas",
-          "win_probability": 0.0891
+          "constructor": "Williams",
+          "win_probability": 0.1533
+        },
+        {
+          "constructor": "Cadillac",
+          "win_probability": 0.0915
         }
       ],
       "predicted_podium": {
-        "P1": "Red Bull Racing",
-        "P2": "Williams",
+        "P1": "Mercedes",
+        "P2": "Red Bull Racing",
         "P3": "Aston Martin"
       }
     },
@@ -775,31 +775,31 @@
       "date": "2026-11-08",
       "sprint": false,
       "is_completed": true,
-      "predicted_winner": "Williams",
+      "predicted_winner": "Red Bull Racing",
       "win_probabilities": [
         {
-          "constructor": "Williams",
-          "win_probability": 0.1387
-        },
-        {
           "constructor": "Red Bull Racing",
-          "win_probability": 0.1372
+          "win_probability": 0.1375
         },
         {
           "constructor": "McLaren",
-          "win_probability": 0.1357
-        },
-        {
-          "constructor": "Mercedes",
           "win_probability": 0.1354
         },
         {
-          "constructor": "Haas",
-          "win_probability": 0.0984
+          "constructor": "Mercedes",
+          "win_probability": 0.1337
+        },
+        {
+          "constructor": "Williams",
+          "win_probability": 0.1322
+        },
+        {
+          "constructor": "Cadillac",
+          "win_probability": 0.0991
         }
       ],
       "predicted_podium": {
-        "P1": "Red Bull Racing",
+        "P1": "Mercedes",
         "P2": "Williams",
         "P3": "Aston Martin"
       }
@@ -811,32 +811,32 @@
       "date": "2026-11-21",
       "sprint": false,
       "is_completed": true,
-      "predicted_winner": "Williams",
+      "predicted_winner": "Red Bull Racing",
       "win_probabilities": [
         {
-          "constructor": "Williams",
-          "win_probability": 0.1602
-        },
-        {
           "constructor": "Red Bull Racing",
-          "win_probability": 0.157
+          "win_probability": 0.1598
         },
         {
           "constructor": "McLaren",
-          "win_probability": 0.1562
+          "win_probability": 0.1583
         },
         {
           "constructor": "Mercedes",
-          "win_probability": 0.1557
+          "win_probability": 0.1554
         },
         {
-          "constructor": "Haas",
-          "win_probability": 0.0891
+          "constructor": "Williams",
+          "win_probability": 0.1533
+        },
+        {
+          "constructor": "Cadillac",
+          "win_probability": 0.0915
         }
       ],
       "predicted_podium": {
-        "P1": "Red Bull Racing",
-        "P2": "Williams",
+        "P1": "Mercedes",
+        "P2": "Red Bull Racing",
         "P3": "Aston Martin"
       }
     },
@@ -851,28 +851,28 @@
       "win_probabilities": [
         {
           "constructor": "Mercedes",
-          "win_probability": 0.1538
-        },
-        {
-          "constructor": "Williams",
-          "win_probability": 0.1535
+          "win_probability": 0.1569
         },
         {
           "constructor": "Red Bull Racing",
-          "win_probability": 0.1519
+          "win_probability": 0.1502
         },
         {
           "constructor": "McLaren",
-          "win_probability": 0.1446
+          "win_probability": 0.1488
         },
         {
-          "constructor": "Haas",
-          "win_probability": 0.0911
+          "constructor": "Williams",
+          "win_probability": 0.1352
+        },
+        {
+          "constructor": "Cadillac",
+          "win_probability": 0.0929
         }
       ],
       "predicted_podium": {
-        "P1": "Red Bull Racing",
-        "P2": "Williams",
+        "P1": "Mercedes",
+        "P2": "Red Bull Racing",
         "P3": "Aston Martin"
       }
     }
@@ -881,52 +881,52 @@
     "constructors": [
       {
         "constructor": "Mercedes",
-        "predicted_points": 577.1,
+        "predicted_points": 739.0,
         "rank": 1
       },
       {
-        "constructor": "Red Bull Racing",
-        "predicted_points": 316.4,
+        "constructor": "Ferrari",
+        "predicted_points": 575.4,
         "rank": 2
       },
       {
-        "constructor": "Ferrari",
-        "predicted_points": 303.4,
+        "constructor": "McLaren",
+        "predicted_points": 301.7,
         "rank": 3
       },
       {
-        "constructor": "Alpine",
-        "predicted_points": 116.1,
+        "constructor": "Red Bull Racing",
+        "predicted_points": 137.3,
         "rank": 4
+      },
+      {
+        "constructor": "Haas",
+        "predicted_points": 115.5,
+        "rank": 5
       },
       {
         "constructor": "Racing Bulls",
         "predicted_points": 109.7,
-        "rank": 5
+        "rank": 6
       },
       {
         "constructor": "Aston Martin",
         "predicted_points": 100.7,
-        "rank": 6
-      },
-      {
-        "constructor": "McLaren",
-        "predicted_points": 90.7,
         "rank": 7
       },
       {
-        "constructor": "Williams",
-        "predicted_points": 74.4,
+        "constructor": "Alpine",
+        "predicted_points": 8.7,
         "rank": 8
       },
       {
-        "constructor": "Haas",
-        "predicted_points": 10.0,
+        "constructor": "Williams",
+        "predicted_points": 6.6,
         "rank": 9
       },
       {
         "constructor": "Cadillac",
-        "predicted_points": 10.0,
+        "predicted_points": 3.8,
         "rank": 10
       },
       {
@@ -941,63 +941,63 @@
         "name": "George Russell",
         "number": 63,
         "constructor": "Mercedes",
-        "predicted_points": 334.7,
+        "predicted_points": 428.6,
         "position": 1,
-        "championship_pct": 38.0
+        "championship_pct": 35.4
       },
       {
         "driver": "ANT",
         "name": "Andrea Kimi Antonelli",
         "number": 12,
         "constructor": "Mercedes",
-        "predicted_points": 242.4,
+        "predicted_points": 310.4,
         "position": 2,
-        "championship_pct": 19.9
-      },
-      {
-        "driver": "VER",
-        "name": "Max Verstappen",
-        "number": 3,
-        "constructor": "Red Bull Racing",
-        "predicted_points": 196.2,
-        "position": 3,
-        "championship_pct": 13.1
+        "championship_pct": 18.5
       },
       {
         "driver": "HAM",
         "name": "Lewis Hamilton",
         "number": 44,
         "constructor": "Ferrari",
-        "predicted_points": 157.8,
-        "position": 4,
-        "championship_pct": 8.4
+        "predicted_points": 299.2,
+        "position": 3,
+        "championship_pct": 17.2
       },
       {
         "driver": "LEC",
         "name": "Charles Leclerc",
         "number": 16,
         "constructor": "Ferrari",
-        "predicted_points": 145.6,
+        "predicted_points": 276.2,
+        "position": 4,
+        "championship_pct": 14.7
+      },
+      {
+        "driver": "NOR",
+        "name": "Lando Norris",
+        "number": 1,
+        "constructor": "McLaren",
+        "predicted_points": 162.9,
         "position": 5,
-        "championship_pct": 7.2
+        "championship_pct": 5.1
       },
       {
-        "driver": "HAD",
-        "name": "Isack Hadjar",
-        "number": 6,
-        "constructor": "Red Bull Racing",
-        "predicted_points": 120.2,
+        "driver": "PIA",
+        "name": "Oscar Piastri",
+        "number": 81,
+        "constructor": "McLaren",
+        "predicted_points": 138.8,
         "position": 6,
-        "championship_pct": 4.9
+        "championship_pct": 3.7
       },
       {
-        "driver": "GAS",
-        "name": "Pierre Gasly",
-        "number": 10,
-        "constructor": "Alpine",
-        "predicted_points": 60.4,
+        "driver": "VER",
+        "name": "Max Verstappen",
+        "number": 3,
+        "constructor": "Red Bull Racing",
+        "predicted_points": 85.1,
         "position": 7,
-        "championship_pct": 1.2
+        "championship_pct": 1.4
       },
       {
         "driver": "LAW",
@@ -1006,16 +1006,34 @@
         "constructor": "Racing Bulls",
         "predicted_points": 60.3,
         "position": 8,
-        "championship_pct": 1.2
+        "championship_pct": 0.7
       },
       {
-        "driver": "COL",
-        "name": "Franco Colapinto",
-        "number": 43,
-        "constructor": "Alpine",
-        "predicted_points": 55.7,
+        "driver": "OCO",
+        "name": "Esteban Ocon",
+        "number": 31,
+        "constructor": "Haas",
+        "predicted_points": 57.8,
         "position": 9,
-        "championship_pct": 1.1
+        "championship_pct": 0.6
+      },
+      {
+        "driver": "BEA",
+        "name": "Oliver Bearman",
+        "number": 87,
+        "constructor": "Haas",
+        "predicted_points": 57.8,
+        "position": 10,
+        "championship_pct": 0.6
+      },
+      {
+        "driver": "HAD",
+        "name": "Isack Hadjar",
+        "number": 6,
+        "constructor": "Red Bull Racing",
+        "predicted_points": 52.2,
+        "position": 11,
+        "championship_pct": 0.5
       },
       {
         "driver": "STR",
@@ -1023,8 +1041,8 @@
         "number": 18,
         "constructor": "Aston Martin",
         "predicted_points": 50.4,
-        "position": 10,
-        "championship_pct": 0.9
+        "position": 12,
+        "championship_pct": 0.5
       },
       {
         "driver": "ALO",
@@ -1032,8 +1050,8 @@
         "number": 14,
         "constructor": "Aston Martin",
         "predicted_points": 50.4,
-        "position": 11,
-        "championship_pct": 0.9
+        "position": 13,
+        "championship_pct": 0.5
       },
       {
         "driver": "LIN",
@@ -1041,69 +1059,51 @@
         "number": 41,
         "constructor": "Racing Bulls",
         "predicted_points": 49.4,
-        "position": 12,
-        "championship_pct": 0.8
-      },
-      {
-        "driver": "NOR",
-        "name": "Lando Norris",
-        "number": 1,
-        "constructor": "McLaren",
-        "predicted_points": 49.0,
-        "position": 13,
-        "championship_pct": 0.8
-      },
-      {
-        "driver": "PIA",
-        "name": "Oscar Piastri",
-        "number": 81,
-        "constructor": "McLaren",
-        "predicted_points": 41.7,
         "position": 14,
-        "championship_pct": 0.6
+        "championship_pct": 0.5
+      },
+      {
+        "driver": "GAS",
+        "name": "Pierre Gasly",
+        "number": 10,
+        "constructor": "Alpine",
+        "predicted_points": 4.5,
+        "position": 15,
+        "championship_pct": 0.0
+      },
+      {
+        "driver": "COL",
+        "name": "Franco Colapinto",
+        "number": 43,
+        "constructor": "Alpine",
+        "predicted_points": 4.2,
+        "position": 16,
+        "championship_pct": 0.0
       },
       {
         "driver": "ALB",
         "name": "Alexander Albon",
         "number": 23,
         "constructor": "Williams",
-        "predicted_points": 38.7,
-        "position": 15,
-        "championship_pct": 0.5
+        "predicted_points": 3.4,
+        "position": 17,
+        "championship_pct": 0.0
       },
       {
         "driver": "SAI",
         "name": "Carlos Sainz",
         "number": 55,
         "constructor": "Williams",
-        "predicted_points": 35.7,
-        "position": 16,
-        "championship_pct": 0.4
+        "predicted_points": 3.2,
+        "position": 18,
+        "championship_pct": 0.0
       },
       {
         "driver": "PER",
         "name": "Sergio Pérez",
         "number": 11,
         "constructor": "Cadillac",
-        "predicted_points": 5.5,
-        "position": 17,
-        "championship_pct": 0.0
-      },
-      {
-        "driver": "OCO",
-        "name": "Esteban Ocon",
-        "number": 31,
-        "constructor": "Haas",
-        "predicted_points": 5.0,
-        "position": 18,
-        "championship_pct": 0.0
-      },
-      {
-        "driver": "BEA",
-        "name": "Oliver Bearman",
-        "number": 87,
-        "constructor": "Haas",
-        "predicted_points": 5.0,
+        "predicted_points": 2.1,
         "position": 19,
         "championship_pct": 0.0
       },
@@ -1112,7 +1112,7 @@
         "name": "Valtteri Bottas",
         "number": 77,
         "constructor": "Cadillac",
-        "predicted_points": 4.5,
+        "predicted_points": 1.7,
         "position": 20,
         "championship_pct": 0.0
       },
